@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" preserveAspectRatio="none">
+<defs>
+<filter id="fiber"><feTurbulence type="fractalNoise" seed="21" numOctaves="3" baseFrequency=".51"/></filter>
+<filter id="fold"><feTurbulence type="fractalNoise" seed="5" numOctaves="4" baseFrequency=".003 .006" result="a"/><feDisplacementMap in="SourceGraphic" in2="a" scale="84" xChannelSelector="R" yChannelSelector="G"/><feGaussianBlur stdDeviation="2.1"/></filter>
+<linearGradient id="tan" gradientTransform="rotate(72 .5 .5)"><stop stop-color="#888"/><stop offset=".37" stop-color="#939393"/><stop offset=".42" stop-color="#676767"/><stop offset=".52" stop-color="#818181"/><stop offset="1" stop-color="#7d7d7d"/></linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2=".12" y2="1"><stop stop-color="#959595"/><stop offset="1" stop-color="#606060"/></linearGradient>
+</defs>
+<rect width="1600" height="980" fill="#808080"/>
+<g filter="url(#fold)">
+<path d="M-130 425 185 61 554 134 1270 -130 1750 55 1600 980H-130Z" fill="url(#tan)"/>
+<path d="M-100 125 185 61 554 134 364 165Z" fill="url(#shade)"/>
+<path d="M-150 60 185 61 554 134 1200 -96H-120Z" fill="url(#tan)"/>
+<path d="M-80 510 378 193 83 302Z" fill="url(#shade)"/>
+<path d="M1080 300 1567 236 1640 -50 1432 6Z" fill="url(#tan)"/>
+<path d="M1080 300 1571 247 1432 209Z" fill="url(#shade)"/>
+<path d="M1825 389 1631 581 1119 778 936 1050H1820Z" fill="url(#tan)"/>
+<path d="M1612 613 1119 778 1650 782Z" fill="url(#shade)"/>
+<path d="M-125 605 278 742 633 790 75 850Z" fill="url(#shade)"/>
+<path d="M-125 605 288 750 520 1050H-180Z" fill="url(#tan)"/>
+</g>
+<rect width="100%" height="100%" filter="url(#fiber)" opacity=".19"/>
+</svg>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#194431">
+  <meta name="description" content="Sompalli Akhil Kumar’s interactive portfolio. Explore computer vision, machine learning, SQL analytics and full-stack projects, with code and validation results.">
+  <title>Sompalli Akhil Kumar — Machine Learning Engineer</title>
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="preload" href="type/BarlowCondensed_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="type/DMSans_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="bot.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="motion.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <filter id="edge" x="-25%" y="-25%" width="150%" height="150%"><feMorphology in="SourceAlpha" result="lift" operator="dilate" radius="3.5"/><feFlood flood-color="#fffae5" result="white"/><feComposite in="white" in2="lift" operator="in" result="stroke"/><feMerge><feMergeNode in="stroke"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <symbol id="spark" viewBox="0 0 48 48"><path d="M24 1v46M1 24h46M8 8l32 32M8 40 40 8" stroke-width="7.7" stroke-linecap="butt"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.11.79-.25.79-.56v-2.16c-3.24.71-3.92-1.37-3.92-1.37-.52-1.35-1.3-1.71-1.3-1.71-1.05-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.72 1.27 3.4.98.1-.76.41-1.27.74-1.56-2.59-.3-5.31-1.3-5.31-5.77 0-1.27.45-2.31 1.2-3.12-.12-.29-.52-1.48.11-3.09 0 0 .98-.31 3.19 1.2a11.1 11.1 0 0 1 5.81 0c2.21-1.51 3.19-1.2 3.19-1.2.63 1.61.23 2.8.11 3.09a4.5 4.5 0 0 1 1.2 3.12c0 4.48-2.73 5.46-5.32 5.75.42.36.79 1.08.79 2.19v3.16c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M3 1.4h18A1.6 1.6 0 0 1 22.6 3v18a1.6 1.6 0 0 1-1.6 1.6H3A1.6 1.6 0 0 1 1.4 21V3A1.6 1.6 0 0 1 3 1.4ZM7.9 6.3a1.85 1.85 0 1 0-3.7 0 1.85 1.85 0 0 0 3.7 0ZM4.5 9.2v10.3h3.1V9.2Zm5.25 0v10.3h3.17v-5.6c0-2.62 3.54-2.83 3.54 0v5.6h3.16v-6.52c0-5.02-5.08-4.85-6.79-2.47v-1.3Z"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8M8 16h6"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.4"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.25"/><rect x="14" y="3" width="7" height="7" rx="1.25"/><rect x="3" y="14" width="7" height="7" rx="1.25"/><rect x="14" y="14" width="7" height="7" rx="1.25"/></symbol>
+    <symbol id="rotate" viewBox="0 0 24 24"><path d="M14.6 17c4.7-.53 8-2.42 8-5 0-2.86-4.76-5.2-10.6-5.2S1.4 9.14 1.4 12c0 2.36 3.1 4.37 8.1 5l-2.8-3m2.8 3-3.2 2.4"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.2" d="M8.5 6v12M15.5 6v12"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4.5v15L19 12Z"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><circle cx="6.5" cy="6.5" r="4.45"/><circle cx="17.5" cy="6.5" r="4.45"/><circle cx="6.5" cy="17.5" r="4.45"/><circle cx="17.5" cy="17.5" r="4.45"/></g></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" height="13" width="13" rx="2"/><path d="M16 5V4q0-2-2-2H4Q2 2 2 4v10q0 2 2 2h1"/></symbol>
+  </svg>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header id="masthead">
+    <div class="bar">
+      <div class="leftbar">
+        <button id="menuBtn" aria-label="Navigation" aria-expanded="false" aria-controls="nav"><svg><use href="#menu"/></svg></button>
+        <nav class="popup" id="nav" aria-label="Navigation menu">
+          <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#background">Education &amp; certifications</a><a href="#contact">Contact</a>
+          <div class="nav-social"><div class="profiles">
+          <a href="https://github.com/SompalliAkhilkumar" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub</a>
+          <a href="https://github.com/23f2004730" target="_blank" rel="noopener"><svg><use href="#github"/></svg>IIT Madras GitHub</a>
+          <a href="https://www.linkedin.com/in/sompalli-akhil-kumar-60139b294/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg>LinkedIn</a>
+        </div>
+      </div>
+        </nav>
+        <nav class="desktop" aria-label="Main navigation"><a href="#home" aria-current="location">Home</a><a href="#about">About</a><a href="#projects">Projects</a></nav>
+        <div class="resumes">
+          <button id="resumeBtn" class="btn outline" aria-expanded="false" aria-controls="cv">
+            Résumé<svg class="chevron"><use href="#down"/></svg>
+          </button>
+          <div class="popup" id="cv" hidden>
+            <p>Download résumé</p>
+            <a download href="resumes/Sompalli_Akhil_Kumar_Machine_Learning_Engineer_Resume.pdf">Machine Learning Engineer <span>PDF</span></a>
+            <a download href="resumes/Sompalli_Akhil_Kumar_Data_Analyst_Resume.pdf">Data Analyst <span>PDF</span></a>
+            <a download href="resumes/Sompalli_Akhil_Kumar_Software_Development_Engineer_Resume.pdf">Software Development Engineer <span>PDF</span></a>
+            <a download href="resumes/Sompalli_Akhil_Kumar_Business_Analyst_Resume.pdf">Business Analyst <span>PDF</span></a>
+          </div>
+        </div>
+      </div>
+      <a href="#home" class="logo" aria-label="Sompalli Akhil Kumar home">Akhil<svg><use href="#spark"/></svg></a>
+      <a class="talk" href="#contact"><span>Let's talk</span><i><svg><use href="#mail"/></svg></i></a>
+    </div>
+  </header>
+  <main>
+    <section id="home" aria-labelledby="name">
+      <div class="hero">
+        <p class="role"><svg><use href="#spark"/></svg>Machine Learning Engineer</p>
+        <div class="title">
+          <h1 id="name" aria-label="Sompalli Akhil Kumar"><span>Sompalli</span> <span>Akhil</span> <span>Kumar</span></h1>
+          <div class="tag left"><i></i>Data analysis</div>
+          <div class="tag right"><i></i>Full stack</div>
+        </div>
+        <div class="bottom">
+          <p class="pitch">I train computer vision models to spot surface defects and build tools to see what they miss.</p>
+          <a class="view" href="#projects"><span>View projects<strong>ML, data &amp; software</strong></span><img src="assets/trek.svg" width="60" height="60" alt=""></a>
+          <button class="mascot" aria-label="Animate the 3D robot" title="Say hi"><canvas id="bot" width="400" height="400"></canvas><svg viewBox="0 0 55 55" aria-hidden="true"><path d="M9 31 14 9 M23 36 41 16 M30 48 49 44"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section id="about" aria-labelledby="atitle">
+      <div class="dome" aria-hidden="true"><div class="face"><i></i><b></b><i></i></div></div>
+      <div class="bio wrap">
+        <h2 class="kicker" id="atitle">About me</h2>
+        <p>I'm Sompalli Akhil Kumar. I build models, data pipelines and web apps that answer practical questions. Which defects did the model miss? Who’s still out on the trail?</p>
+        <div class="about-links"><div class="profiles">
+          <a href="https://github.com/SompalliAkhilkumar" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub</a>
+          <a href="https://github.com/23f2004730" target="_blank" rel="noopener"><svg><use href="#github"/></svg>IIT Madras GitHub</a>
+          <a href="https://www.linkedin.com/in/sompalli-akhil-kumar-60139b294/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg>LinkedIn</a>
+        </div>
+      </div>
+      </div>
+      <div class="skills"><div class="belt"><span><svg><use href="#spark"/></svg>Python<svg><use href="#spark"/></svg>PyTorch<svg><use href="#spark"/></svg>SQL<svg><use href="#spark"/></svg>Power BI<svg><use href="#spark"/></svg>Flask<svg><use href="#spark"/></svg>JavaScript<svg><use href="#spark"/></svg>Pandas<svg><use href="#spark"/></svg>Git<svg><use href="#spark"/></svg>scikit-learn</span><span aria-hidden="true"><svg><use href="#spark"/></svg>Python<svg><use href="#spark"/></svg>PyTorch<svg><use href="#spark"/></svg>SQL<svg><use href="#spark"/></svg>Power BI<svg><use href="#spark"/></svg>Flask<svg><use href="#spark"/></svg>JavaScript<svg><use href="#spark"/></svg>Pandas<svg><use href="#spark"/></svg>Git<svg><use href="#spark"/></svg>scikit-learn</span></div><button class="round" id="beltBtn" aria-label="Pause skills"><svg><use href="#pause"/></svg></button></div>
+    </section>
+    <section class="block" id="projects" aria-labelledby="ptitle">
+      <div class="wrap"><div class="section-head">
+        <div><p class="kicker">Portfolio</p><h2 id="ptitle">Selected projects</h2></div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button aria-pressed="true" data-type="all">All</button>
+          <button aria-pressed="false" data-type="ml">Machine learning</button>
+          <button aria-pressed="false" data-type="data">Data</button>
+          <button aria-pressed="false" data-type="software">Software</button>
+        </div>
+      </div>
+      <div class="cards">
+        <article data-types="ml data software">
+          <div class="art"><img src="assets/vision.svg" width="800" height="400" alt="Illustration of a computer vision mask on a metal strip"></div>
+          <div class="tags">Computer vision <b>·</b> PyTorch <b>·</b> Gradio</div>
+          <h3><button data-project="vision" aria-haspopup="dialog">SurfaceGuard AI <svg><use href="#plus"/></svg></button></h3>
+          <p>I trained four models to locate surface defects, then measured which flaws they missed most often.</p>
+        </article>
+        <article data-types="software">
+          <div class="art"><img src="assets/trek.svg" width="800" height="400" alt="An illustrated route through mountain peaks at sunrise"></div>
+          <div class="tags">Full stack <b>·</b> Flask <b>·</b> Redis</div>
+          <h3><button data-project="trek" aria-haspopup="dialog">Trekking management <svg><use href="#plus"/></svg></button></h3>
+          <p>I built a booking app that checks capacity, assigns staff and tracks who returns from each trek.</p>
+        </article>
+        <article data-types="data">
+          <div class="art"><img loading="lazy" src="assets/warehouse.svg" width="800" height="400" alt="Three layers of a data warehouse connected to source systems"></div>
+          <div class="tags">Data engineering <b>·</b> SQL Server <b>·</b> ETL</div>
+          <h3><button data-project="warehouse" aria-haspopup="dialog">Sales data warehouse <svg><use href="#plus"/></svg></button></h3>
+          <p>I brought sales, product and customer records together so analysts can compare revenue in a single query.</p>
+        </article>
+        <article data-types="ml data">
+          <div class="art"><img loading="lazy" src="assets/equipment.svg" width="800" height="400" alt="Illustration of an excavator against a sales chart"></div>
+          <div class="tags">Regression <b>·</b> Python <b>·</b> LightGBM</div>
+          <h3><button data-project="equipment" aria-haspopup="dialog">Heavy equipment pricing <svg><use href="#plus"/></svg></button></h3>
+          <p>I used 138,000 sales records to study how a machine’s age and hours of use influence its sale price.</p>
+        </article>
+      </div>
+    </div></section>
+    <section id="background" aria-labelledby="btitle">
+      <div class="wrap record">
+        <div><p class="kicker">Background</p><h2 id="btitle">Education &amp;<br>certifications</h2></div>
+      <div class="credentials">
+        <h3>Education</h3>
+        <div><strong>BS in Data Science &amp; Applications</strong><p>IIT Madras <b>·</b> 2023 – Present</p></div>
+        <div><strong>B.Tech in Computer Science &amp; Engineering</strong><p>Sri Venkateswara University College of Engineering, Tirupati <b>·</b> 2022 – 2026</p></div>
+        <h3>Certifications</h3>
+        <div><strong>Oracle Cloud Infrastructure 2025</strong><p>Data Science Professional and Generative AI Professional</p></div>
+        <div><strong>IBM</strong><p>Tools for Data Science</p></div>
+      </div>
+      </div>
+    </section>
+    <section id="contact" aria-labelledby="ctitle">
+      <div class="wrap reach">
+        <div>
+          <p class="kicker">Available for work</p>
+          <h2 id="ctitle">Let’s talk<span>.</span></h2>
+          <p>Open to machine learning, analytics and software engineering roles in Bengaluru.</p>
+        <div class="email"><a href="mailto:akhilsompalli007@gmail.com">akhilsompalli007@gmail.com</a><button class="round" id="copyBtn" aria-label="Copy email" title="Copy email"><svg><use href="#copy"/></svg></button><span role="status" id="status"></span></div>
+<div class="profiles">
+          <a href="https://github.com/SompalliAkhilkumar" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub</a>
+          <a href="https://github.com/23f2004730" target="_blank" rel="noopener"><svg><use href="#github"/></svg>IIT Madras GitHub</a>
+          <a href="https://www.linkedin.com/in/sompalli-akhil-kumar-60139b294/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg>LinkedIn</a>
+        </div>
+              </div>
+        <div class="scene">
+          <canvas id="knot" width="800" height="800" tabindex="0" aria-label="Interactive 3D light sculpture. Drag or use the arrow keys to rotate. Press Home to reset."></canvas>
+          <div class="control" hidden>
+            <span><svg><use href="#rotate"/></svg>Drag to rotate</span>
+            <button class="round" id="toggle" aria-label="Pause animation" title="Pause animation"><svg><use href="#pause"/></svg></button>
+          </div>
+        </div>
+            </div>
+    </section>
+  </main>
+  <footer><span>© 2026 Sompalli Akhil Kumar</span><a href="#home">Back to top</a></footer>
+  <dialog id="case" aria-labelledby="projectTitle">
+    <div class="modal-head"><h2 id="projectTitle"></h2><button class="round" id="dismiss" aria-label="Close project"><svg><use href="#close"/></svg></button></div>
+    <div id="details"></div>
+  </dialog>
+</body>
+</html>
